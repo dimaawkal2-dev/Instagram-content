@@ -19,17 +19,19 @@
 ## في حساب Canva
 - أُنشئ مجلد **No Perfect Parents** في حساب Canva.
 - رُفعت نسخ PDF من شرائح الأسابيع 1–8 إلى مكتبة Canva (Uploads).
-- أُنشئت عروض Canva قابلة للتعديل للأسابيع 1–4 داخل المجلد (بعدد الشرائح نفسه). الأسابيع 5–8: نفدت أرصدة Canva AI، فاستوردوا ملفات `.pptx` يدويًا (مجانًا).
+- أُنشئت عروض Canva قابلة للتعديل للأسابيع 1–8 داخل المجلد (بعدد الشرائح نفسه).
 - ملاحظة: أداة الرفع في Canva لا تقبل ملفات PowerPoint مباشرة، لذلك رُفعت بصيغة PDF. لتعديل كامل، استوردوا ملف `.pptx` يدويًا من Canva ← Import file.
 
-## لإكمال الأسابيع 5–8 لاحقًا
-بانتظار تجدّد أرصدة Canva AI. ملفات PDF مرفوعة مسبقًا إلى Canva (معرّفات الملفات):
+## العروض في Canva (مكتملة)
+مجلد Canva: [No Perfect Parents](https://www.canva.com/folder/FAHbqJtuYcw)
 
-| الأسبوع | File ID |
-|---|---|
-| Week 5 | `oAHbqDqWm7w` |
-| Week 6 | `oAHbqMjNAGE` |
-| Week 7 | `oAHbqF3QLoc` |
-| Week 8 | `oAHbqBNO1Zk` |
-
-مجلد Canva: `FAHbqJtuYcw`. عروض جاهزة: Week 1 `DAHbqJAeRe8` · Week 2 `DAHbqWXRI2Y` · Week 3 `DAHbqVtWtXE` · Week 4 `DAHbqSz-r4Q`.
+| الأسبوع | الشرائح | الرابط |
+|---|---|---|
+| Week 1: Kind and Firm | 29 | https://canva.link/tcjhm1qjm2i47k5 |
+| Week 2: Your Calm Comes First | 25 | https://canva.link/yjx0bads4lxpt9i |
+| Week 3: The Belief Behind the Behavior | 23 | https://canva.link/4dg0ujw1da9zp32 |
+| Week 4: Connection Before Correction | 21 | https://canva.link/z9h4wy34hmlox9z |
+| Week 5: Focus on Solutions | 21 | https://canva.link/9zq6yit3k4zoxa9 |
+| Week 6: Routines, Choices & Cooperation | 21 | https://canva.link/x7yylihefeujpu8 |
+| Week 7: Family Meetings, Siblings & Screens | 19 | https://canva.link/id1gwwtk9gh2ar3 |
+| Week 8: Mistakes Are Opportunities to Learn | 19 | https://canva.link/e8xonrv5916c75a |
